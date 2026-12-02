@@ -1,0 +1,16 @@
+FOTO PANIC - pacote PWA
+
+CONTEUDO
+  index.html, manifest.json, sw.js, .nojekyll, icons/ (4 PNGs)
+
+PASSO A PASSO
+1) GitHub: crie o repositorio "foto-panic" (publico) e envie TODOS os arquivos
+   desta pasta para a raiz (inclusive a pasta icons e o arquivo .nojekyll).
+2) Settings > Pages > Branch: main / (root) > Save.
+3) Aguarde 1-2 min. O jogo fica em: https://963299.github.io/foto-panic/
+4) PWABuilder (pwabuilder.com): cole o endereco acima > Start > Package for stores > Android > gere o APK.
+   (alternativa: Hermit, criando um app a partir do mesmo endereco)
+5) Para atualizar o jogo: troque o index.html no GitHub e mude V='foto-panic-v1'
+   para v2, v3... no sw.js (assim o celular baixa a versao nova).
+
+NAO PRECISA de Firebase: o jogo roda 100% no aparelho (fotos e musicas escolhidas ficam so no celular).
